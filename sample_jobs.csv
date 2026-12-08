@@ -1,0 +1,4 @@
+Company,Position / Job Title,Career Page / Link,Location,Description,Skills,Employment Type,Source
+Northstar Labs,Junior Python Developer,https://example.com/jobs/python-dev,Remote,"Build APIs and internal automation tools using Python and SQL.",Python;SQL;FastAPI;Git,Full-time,Sample dataset
+Fieldnote Analytics,Data Analyst Intern,https://example.com/jobs/data-analyst,Indore,"Analyze business data, prepare reports and build dashboards.",Python;SQL;Excel;Power BI,Internship,Sample dataset
+Copperline Systems,Frontend Engineer,https://example.com/jobs/frontend,Remote,"Build accessible interfaces with React and TypeScript.",React;TypeScript;JavaScript;CSS,Full-time,Sample dataset

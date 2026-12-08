@@ -1,0 +1,14 @@
+# JobPilot 0.4.9 - Python 3.14 compatible dependency set
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.9
+openpyxl>=3.1,<4
+pypdf>=5,<7
+
+# DOCX resume extraction uses Python's standard-library zipfile/xml modules.
+# python-docx/lxml are intentionally not required.
+
+requests>=2.32,<3
+
+# For local regression tests
+httpx>=0.27,<1

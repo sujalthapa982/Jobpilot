@@ -1,0 +1,2 @@
+company,job_title,job_url,location,description,skills,employment_type,source
+JobPilot Test Employer,Python Developer,http://127.0.0.1:8000/test-application.html,Remote,Python SQL developer role with Python and SQL skills,python;sql,Full-time,Local test fixture

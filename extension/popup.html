@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="popup.css"><title>JobPilot</title></head><body><header><div class="mark">J</div><div><b>jobpilot<span>.</span></b><small>WORKDAY &amp; BULK AUTOMATION</small></div><i id="connection" class="offline" title="Server connection status">●</i></header><main>
+<div class="field"><label>ACTIVE CANDIDATE</label><select id="candidate"><option value="">Loading profiles…</option></select></div>
+<div id="candidate-attention" class="attention-box" hidden></div>
+<div class="active-card"><div class="card-label">ACTIVE TAB</div><b id="page-title">Checking current tab…</b><small id="ats-label">ATS detection pending</small></div>
+<button class="button primary" id="start-batch">Start bulk apply <span>→</span></button>
+<div class="btn-row">
+  <button class="button secondary" id="retry-current" disabled>Continue job ↻</button>
+  <button class="button secondary" id="continue-batch" disabled>Skip &amp; next ↗</button>
+</div>
+<div class="btn-row">
+  <button class="button secondary" id="fill">Autofill this page</button>
+  <button class="button secondary danger" id="stop-batch" disabled>Stop batch ■</button>
+</div>
+<div class="btn-row">
+  <button class="button secondary" id="open-next">Open next ↗</button>
+  <button class="button secondary" id="mark-submitted" disabled>Mark submitted ✓</button>
+</div>
+<div class="options-box">
+  <div class="opt-title">AUTOMATION &amp; WORKDAY SIGN-IN</div>
+  <label class="opt-row"><input type="checkbox" id="opt-auto-submit" checked> <span>Auto-submit validated applications</span></label>
+  <label class="opt-row"><input type="checkbox" id="opt-ai-answers" checked> <span>Auto-draft high-confidence AI answers</span></label>
+  <label class="opt-row"><input type="checkbox" id="opt-auto-login" checked> <span>Auto Workday sign-in &amp; create account</span></label>
+  <label class="opt-row"><input type="checkbox" id="opt-pause-login" checked> <span>Pause &amp; keep tab open if manual login/OTP needed</span></label>
+  <div class="pwd-row">
+    <span>Workday password</span>
+    <input type="password" id="opt-wd-password" placeholder="Candidate password" spellcheck="false" autocomplete="off">
+  </div>
+  <div class="btn-row"><button class="button secondary" id="save-wd-password">Save for session</button><button class="button secondary" id="fill-wd-password">Fill password only</button></div>
+  <button class="button primary" id="create-wd-account">Create / sign in account</button>
+  <button class="button secondary" id="attach-resume-only">Attach resume only</button>
+</div>
+<div class="divider"></div>
+<div class="queue-row">
+  <div class="stat-pair">
+    <div class="stat-pill"><b><span id="queue-count">—</span></b><small>Prepared</small></div>
+    <div class="stat-pill sub"><b><span id="submitted-count">—</span></b><small>Submitted</small></div>
+  </div>
+  <button id="refresh" class="refresh" title="Refresh queue">↻</button>
+</div>
+<div id="batch-counters" class="counter-grid" hidden></div>
+<div id="batch-status" class="batch-status">No bulk run active.</div>
+<div id="message" class="message">Connect to your local JobPilot workspace.</div>
+<p class="notice">Workday clicks "Sign in with email", uses candidate email + saved password, waits cleanly across multi-step pages, submits, and updates DB counts live.</p>
+</main><script src="popup.js"></script></body></html>

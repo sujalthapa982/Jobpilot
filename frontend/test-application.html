@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JobPilot Automation Test Form</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#173b5c 0%,#0a1c30 48%,#071321 100%);color:#edf2f8;font:15px Inter,Arial,sans-serif}.wrap{max-width:720px;margin:48px auto;padding:0 20px}.card{background:linear-gradient(145deg,#122b45,#0c1e32);border:1px solid #2a4662;border-radius:16px;padding:30px;box-shadow:0 18px 50px #0005}.tag{font:11px monospace;letter-spacing:1px;color:#dfbd78}h1{font-size:27px;letter-spacing:-1px;margin:10px 0 6px;color:#f1f4f8}.muted{color:#a1b3c6;font-size:13px;line-height:1.6}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}.field{display:flex;flex-direction:column;gap:7px}.full{grid-column:1/-1}label{font-size:12px;font-weight:650;color:#dce6f0}input,textarea{border:1px solid #2b4965;border-radius:8px;padding:12px;font:14px inherit;background:#091b2e;color:#edf2f8}textarea{min-height:90px}button{margin-top:22px;background:linear-gradient(110deg,#b98a39,#e3c27a);color:#17283b;border:0;border-radius:8px;padding:13px 18px;font-weight:700;cursor:pointer}.success{display:none;margin-top:20px;background:#17392f;border:1px solid #2d6554;border-radius:10px;padding:18px;color:#a9ddc5}.success strong{display:block;margin-bottom:5px}@media(max-width:600px){.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body><main class="wrap"><section class="card">
+<div class="tag">JOBPILOT · LOCAL TEST FIXTURE</div>
+<h1>Junior Data Engineer</h1>
+<p class="muted">Example Employer · Remote · This is a fake local form for testing JobPilot automation. It does not send data to an employer or external service.</p>
+<form id="application-form">
+<div class="grid">
+<div class="field"><label for="first_name">First name *</label><input id="first_name" name="first_name" autocomplete="given-name" required></div>
+<div class="field"><label for="last_name">Last name *</label><input id="last_name" name="last_name" autocomplete="family-name" required></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required></div>
+<div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+<div class="field full"><label for="location">Location</label><input id="location" name="location"></div>
+<div class="field full"><label for="resume">Resume / CV</label><input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx"></div>
+<div class="field full"><label for="summary">Professional summary</label><textarea id="summary" name="summary"></textarea></div>
+</div>
+<button type="submit">Submit application</button>
+</form>
+<div class="success" id="success" role="status"><strong>Thank you for applying!</strong>Your test application was accepted by this local fixture. No external application was submitted.</div>
+</section></main>
+<script>
+document.getElementById('application-form').addEventListener('submit',event=>{
+ event.preventDefault();
+ document.getElementById('application-form').style.display='none';
+ document.getElementById('success').style.display='block';
+});
+</script>
+</body></html>

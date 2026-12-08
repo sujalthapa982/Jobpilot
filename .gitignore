@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+data/uploads/*
+data/resumes/*
+!data/uploads/.gitkeep
+!data/resumes/.gitkeep
+
+data/jobpilot.db
+data/integrations.json
+!data/uploads/.gitkeep
+!data/resumes/.gitkeep
+
+.env

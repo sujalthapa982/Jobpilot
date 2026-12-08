@@ -1,0 +1,5 @@
+company,job_title,job_url,location,description,skills,employment_type,source
+Demo A,Python Developer,http://127.0.0.1:8000/bulk-test.html?case=one,Remote,Python SQL,python;sql,Full-time,Local test
+Demo B,Python Developer,http://127.0.0.1:8000/bulk-test.html?case=review,Remote,Python SQL,python;sql,Full-time,Local test
+Demo C,Python Developer,http://127.0.0.1:8000/bulk-test.html?case=three,Remote,Python SQL,python;sql,Full-time,Local test
+Demo D,Python Developer,http://127.0.0.1:8000/bulk-test.html?case=answers,Remote,Python SQL,python;sql,Full-time,Local test
